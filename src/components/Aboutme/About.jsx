@@ -17,7 +17,11 @@ export default function About() {
             delectus cumque dicta adipisci? Cum dignissimos asperiores, quaerat
             reprehenderit mollitia, dolor sint velit unde
           </p>
-          <a href="/public/M_Resume.pdf" className=" btn btn-dark mt-3">
+          <a
+            href="/public/M_Resume.pdf"
+            download="CV.pdf"
+            className=" btn btn-dark mt-3"
+          >
             Download Resume
           </a>
         </div>

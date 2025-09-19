@@ -1,11 +1,15 @@
 import React from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faEnvelope, faPhone } from "@fortawesome/free-solid-svg-icons";
-import { faLinkedin, faFacebook, faTwitter } from "@fortawesome/free-brands-svg-icons";
+import {
+  faLinkedin,
+  faFacebook,
+  faTwitter,
+} from "@fortawesome/free-brands-svg-icons";
 
 export default function Footer() {
   return (
-      <footer className="bg-dark text-light py-4">
+    <footer className="bg-dark text-light py-4">
       <div className="container d-flex flex-column flex-md-row justify-content-between align-items-center">
         <div>
           <h5 className="mb-3">GET IN TOUCH</h5>
@@ -19,14 +23,12 @@ export default function Footer() {
           </p>
         </div>
 
-        {/* Center - Button */}
         <div className="my-3 my-md-0">
           <a href="mailto:kr12@hotmail.com" className="btn btn-outline-light">
             CONTACT ME
           </a>
         </div>
 
-        {/* Right - Social & Copyright */}
         <div className="text-center text-md-end">
           <div className="mb-2">
             <a href="https://linkedin.com" className="text-light me-3">
